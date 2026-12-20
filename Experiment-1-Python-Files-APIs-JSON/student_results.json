@@ -1,0 +1,77 @@
+[
+    {
+        "student_id": 1,
+        "name": "Aarav",
+        "python": 92.0,
+        "mathematics": 88.0,
+        "science": 95.0,
+        "total": 275.0,
+        "percentage": 91.67,
+        "grade": "A+",
+        "supplementary_data": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough",
+            "phone": "1-770-736-8031 x56442"
+        }
+    },
+    {
+        "student_id": 2,
+        "name": "Diya",
+        "python": 78.0,
+        "mathematics": 82.0,
+        "science": 75.0,
+        "total": 235.0,
+        "percentage": 78.33,
+        "grade": "B",
+        "supplementary_data": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh",
+            "phone": "010-692-6593 x09125"
+        }
+    },
+    {
+        "student_id": 3,
+        "name": "Arjun",
+        "python": 65.0,
+        "mathematics": 70.0,
+        "science": 68.0,
+        "total": 203.0,
+        "percentage": 67.67,
+        "grade": "C",
+        "supplementary_data": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven",
+            "phone": "1-463-123-4447"
+        }
+    },
+    {
+        "student_id": 4,
+        "name": "Meera",
+        "python": 45.0,
+        "mathematics": 52.0,
+        "science": 48.0,
+        "total": 145.0,
+        "percentage": 48.33,
+        "grade": "F",
+        "supplementary_data": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis",
+            "phone": "493-170-9623 x156"
+        }
+    },
+    {
+        "student_id": 5,
+        "name": "Rohan",
+        "python": 88.0,
+        "mathematics": 91.0,
+        "science": 84.0,
+        "total": 263.0,
+        "percentage": 87.67,
+        "grade": "A",
+        "supplementary_data": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview",
+            "phone": "(254)954-1289"
+        }
+    }
+]
